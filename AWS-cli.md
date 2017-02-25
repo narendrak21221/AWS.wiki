@@ -109,9 +109,9 @@ jmespath-0.9.0 rsa-3.4.2 s3transfer-0.1.7
 
 [root@localhost ~]# aws configure
 
-AWS Access Key ID [None]: AKIAJCDTMQDTEPXT5ZHA
+AWS Access Key ID [None]: AKIAJCDTMQDTEPXT5XXZHA
 
-AWS Secret Access Key [None]: bn3JxLWYUmDp5gtidMsKclvUxvwH4Ep306+9/tWy
+AWS Secret Access Key [None]: xbn3JxLWYUmDp5gtidMsKclvUxvwH4Ep306+9/tWyx
 
 Default region name [None]: us-east-1
 
